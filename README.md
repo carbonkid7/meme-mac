@@ -1,4 +1,4 @@
-# Meme Mac 👋💥
+# ⊑ Meme Mac ⊒
 
 A menu-bar app that turns your MacBook's hidden accelerometer into a meme soundboard.
 Tap it and it says "bruh". Slap it and it screams. Triple-tap for an airhorn combo.
