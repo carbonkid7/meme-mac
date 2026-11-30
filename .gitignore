@@ -1,0 +1,8 @@
+# Build output
+build/
+
+# macOS
+.DS_Store
+
+# Personal meme clips (third-party audio, not redistributed)
+audios/
